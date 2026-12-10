@@ -3,8 +3,8 @@
   "weekStart": "2026-12-07",
   "carryoverCents": 103007,
   "spentCents": 0,
-  "addedCents": 0,
-  "transactions": 21,
+  "addedCents": 51454,
+  "transactions": 22,
   "lastBackupTransaction": 0,
   "entries": [
     {
@@ -181,14 +181,24 @@
       "amountCents": 9031,
       "balanceCents": 103007,
       "note": "Mc gift"
+    },
+    {
+      "id": "8b68e2aa-5ac2-47dc-a599-7a20015ba1db",
+      "date": "2026-12-10T12:52:26.767Z",
+      "weekStart": "2026-12-07",
+      "type": "Net Pay",
+      "netPayCents": 171513,
+      "amountCents": 51454,
+      "balanceCents": 154461,
+      "note": "Net pay: $1,715.13 — 30% to spending"
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-10T12:52:07.943Z",
-  "available": 1030.07,
+  "lastUpdated": "2026-12-10T12:52:26.768Z",
+  "available": 1544.61,
   "carryover": 1030.07,
   "spentThisWeek": 0,
-  "addedThisWeek": 0,
+  "addedThisWeek": 514.54,
   "weeklyAllowance": 0,
   "deletedEntries": [
     {
