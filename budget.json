@@ -2,9 +2,9 @@
   "version": 2,
   "weekStart": "2026-12-07",
   "carryoverCents": 103007,
-  "spentCents": 0,
+  "spentCents": 21368,
   "addedCents": 51454,
-  "transactions": 22,
+  "transactions": 23,
   "lastBackupTransaction": 0,
   "entries": [
     {
@@ -191,13 +191,22 @@
       "amountCents": 51454,
       "balanceCents": 154461,
       "note": "Net pay: $1,715.13 — 30% to spending"
+    },
+    {
+      "id": "5b33ff06-d21c-4795-a979-0ff50656baf6",
+      "date": "2026-12-10T12:53:00.042Z",
+      "weekStart": "2026-12-07",
+      "type": "Spend",
+      "amountCents": 21368,
+      "balanceCents": 133093,
+      "note": "Gifts"
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-10T12:52:26.768Z",
-  "available": 1544.61,
+  "lastUpdated": "2026-12-10T12:53:00.043Z",
+  "available": 1330.93,
   "carryover": 1030.07,
-  "spentThisWeek": 0,
+  "spentThisWeek": 213.68,
   "addedThisWeek": 514.54,
   "weeklyAllowance": 0,
   "deletedEntries": [
