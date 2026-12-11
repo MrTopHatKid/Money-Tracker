@@ -2,9 +2,9 @@
   "version": 2,
   "weekStart": "2026-12-07",
   "carryoverCents": 103007,
-  "spentCents": 21368,
+  "spentCents": 23368,
   "addedCents": 51454,
-  "transactions": 23,
+  "transactions": 24,
   "lastBackupTransaction": 0,
   "entries": [
     {
@@ -200,13 +200,22 @@
       "amountCents": 21368,
       "balanceCents": 133093,
       "note": "Gifts"
+    },
+    {
+      "id": "845cb78c-7593-446b-a8f4-cf095bfd8bae",
+      "date": "2026-12-11T15:46:16.157Z",
+      "weekStart": "2026-12-07",
+      "type": "Spend",
+      "amountCents": 2000,
+      "balanceCents": 131093,
+      "note": "Repayed cash given"
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-10T12:53:00.043Z",
-  "available": 1330.93,
+  "lastUpdated": "2026-12-11T15:46:16.157Z",
+  "available": 1310.93,
   "carryover": 1030.07,
-  "spentThisWeek": 213.68,
+  "spentThisWeek": 233.68,
   "addedThisWeek": 514.54,
   "weeklyAllowance": 0,
   "deletedEntries": [
