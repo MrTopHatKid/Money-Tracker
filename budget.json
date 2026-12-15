@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "weekStart": "2026-12-07",
-  "carryoverCents": 103007,
-  "spentCents": 26702,
-  "addedCents": 51454,
+  "weekStart": "2026-12-14",
+  "carryoverCents": 127759,
+  "spentCents": 0,
+  "addedCents": 0,
   "transactions": 25,
   "lastBackupTransaction": 0,
   "entries": [
@@ -221,11 +221,11 @@
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-13T23:49:42.070Z",
+  "lastUpdated": "2026-12-15T07:03:38.015Z",
   "available": 1277.59,
-  "carryover": 1030.07,
-  "spentThisWeek": 267.02,
-  "addedThisWeek": 514.54,
+  "carryover": 1277.59,
+  "spentThisWeek": 0,
+  "addedThisWeek": 0,
   "weeklyAllowance": 0,
   "deletedEntries": [
     {
