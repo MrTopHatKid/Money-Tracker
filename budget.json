@@ -2,9 +2,9 @@
   "version": 2,
   "weekStart": "2026-12-14",
   "carryoverCents": 127759,
-  "spentCents": 0,
+  "spentCents": 13989,
   "addedCents": 0,
-  "transactions": 25,
+  "transactions": 26,
   "lastBackupTransaction": 0,
   "entries": [
     {
@@ -218,13 +218,22 @@
       "amountCents": 3334,
       "balanceCents": 127759,
       "note": "Breakfast"
+    },
+    {
+      "id": "976405b6-5d29-4a7f-8b85-5bed555e4201",
+      "date": "2026-12-16T22:36:03.843Z",
+      "weekStart": "2026-12-14",
+      "type": "Spend",
+      "amountCents": 13989,
+      "balanceCents": 113770,
+      "note": "Costco"
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-15T07:03:38.015Z",
-  "available": 1277.59,
+  "lastUpdated": "2026-12-16T22:36:03.843Z",
+  "available": 1137.7,
   "carryover": 1277.59,
-  "spentThisWeek": 0,
+  "spentThisWeek": 139.89,
   "addedThisWeek": 0,
   "weeklyAllowance": 0,
   "deletedEntries": [
