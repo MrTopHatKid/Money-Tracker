@@ -2,9 +2,9 @@
   "version": 2,
   "weekStart": "2026-12-14",
   "carryoverCents": 127759,
-  "spentCents": 13989,
+  "spentCents": 15497,
   "addedCents": 0,
-  "transactions": 26,
+  "transactions": 27,
   "lastBackupTransaction": 0,
   "entries": [
     {
@@ -227,13 +227,22 @@
       "amountCents": 13989,
       "balanceCents": 113770,
       "note": "Costco"
+    },
+    {
+      "id": "a9ca6bc0-296f-432a-b582-c0b565a46ddb",
+      "date": "2026-12-16T22:36:16.160Z",
+      "weekStart": "2026-12-14",
+      "type": "Spend",
+      "amountCents": 1508,
+      "balanceCents": 112262,
+      "note": "Walmart"
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-16T22:36:03.843Z",
-  "available": 1137.7,
+  "lastUpdated": "2026-12-16T22:36:16.160Z",
+  "available": 1122.62,
   "carryover": 1277.59,
-  "spentThisWeek": 139.89,
+  "spentThisWeek": 154.97,
   "addedThisWeek": 0,
   "weeklyAllowance": 0,
   "deletedEntries": [
