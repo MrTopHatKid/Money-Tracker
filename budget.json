@@ -3,8 +3,8 @@
   "weekStart": "2026-12-21",
   "carryoverCents": 112262,
   "spentCents": 471,
-  "addedCents": 0,
-  "transactions": 28,
+  "addedCents": 48339,
+  "transactions": 29,
   "lastBackupTransaction": 0,
   "entries": [
     {
@@ -245,14 +245,24 @@
       "amountCents": 471,
       "balanceCents": 111791,
       "note": "Value village gift"
+    },
+    {
+      "id": "7ea97428-d4ac-4e57-bfb6-f8fbaf58ab26",
+      "date": "2026-12-24T16:21:24.322Z",
+      "weekStart": "2026-12-21",
+      "type": "Net Pay",
+      "netPayCents": 161130,
+      "amountCents": 48339,
+      "balanceCents": 160130,
+      "note": "Net pay: $1,611.30 — 30% to spending"
     }
   ],
   "processedShortcutIds": [],
-  "lastUpdated": "2026-12-23T00:56:53.173Z",
-  "available": 1117.91,
+  "lastUpdated": "2026-12-24T16:21:24.323Z",
+  "available": 1601.3,
   "carryover": 1122.62,
   "spentThisWeek": 4.71,
-  "addedThisWeek": 0,
+  "addedThisWeek": 483.39,
   "weeklyAllowance": 0,
   "deletedEntries": [
     {
